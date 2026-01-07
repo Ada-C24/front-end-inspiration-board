@@ -1,0 +1,14 @@
+.cards__list {
+	list-style: none;
+	padding: 16px 0 0; /* room for pin above first row */
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 40px;
+	width: 100%;
+	box-sizing: border-box;
+	overflow: visible; /* allow pin to extend outside card box */
+}
+
+.no-bullet {
+	list-style: none;
+}

@@ -1,0 +1,49 @@
+li {
+  list-style: none;
+}
+
+.select-button-wrapper {
+  background-color: transparent;
+  background: none;
+  -webkit-appearance: none;
+  appearance: none;
+  color: rgba(255, 255, 255, 0.70);
+  border: none;
+  text-align: start;
+  padding: 0; /* remove default button padding */
+  width: 100%; /* align with container width */
+  display: block; /* use block layout to align left consistently */
+  padding-block: 8px; /* add vertical padding inside each item */
+  padding-inline: 0; /* keep left/right alignment flush */
+}
+
+.selected {
+  display: flex;
+  align-items: center;
+  border-left:4px solid rgb(229, 206, 54);
+  background-color: rgba(176, 139, 139, 0.2); /* 20% opacity of #B08B8B */
+}
+
+.title-style {
+  font-size: 16px;;
+}
+.owner-style {
+  font-size: 12px;
+}
+
+.board-delete-btn {
+  background: none;
+  border: none;
+  /* padding: 0; */
+  cursor: pointer;
+}
+
+.trash-icon {
+  width: 18px; 
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.trash-icon:hover {
+  content: url("../../assets/trash-bin-white.png");
+  transform: scale(1.2)
+}
