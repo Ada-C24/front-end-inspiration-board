@@ -1,0 +1,16 @@
+#root {
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  padding: 2rem;
+}
+
+.existing-boards-container {
+  margin-top: 2rem;
+}
+
+#hidden {
+  display: none;
+} 
