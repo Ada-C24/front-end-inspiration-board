@@ -1,0 +1,83 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-top: 2rem;
+  text-align: center;
+}
+
+body {
+  background: linear-gradient(180deg, #BFA8EC 0%, #007DE3 100% );
+  color:white;
+}
+
+h1 {
+  font-family: "Fredoka", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: bold;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+h2 {
+  font-family: "Fredoka", sans-serif;
+  font-size: 2rem;
+  font-weight: 1000;
+  font-style: bold;
+  font-variation-settings:
+    "wdth" 100;
+}
+#board-container {
+  justify-items: center;
+}
+
+#board-title-container {
+  /* background-color: #1cd16b; */
+  display: flex;
+  height: 10vh;
+  justify-content: space-between;
+  width: 70vw;
+}
+
+#board-title {
+  align-self: center;
+}
+
+#select-board {
+  align-self: center;
+}
+
+.collapsible {
+  font-weight: bolder;
+  background:white;
+  color: #4F92F7;
+  width: 100%;
+  cursor: pointer;
+}
+
+.collapsible-container {
+  border-radius: .5rem;
+  color: #4F92F7;
+  background-color: white;
+  width: 20rem;
+  position: relative;
+  align-items: center;
+  justify-self: center;
+  margin-bottom: 1rem;
+}
+
+#board-views {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+}
+
+.board-control { 
+  display: flex; 
+  align-items: center; 
+  gap: 0.5em; 
+  justify-content: center;
+}
