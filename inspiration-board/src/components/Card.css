@@ -1,0 +1,56 @@
+/* Card container styled as sticky note */
+.card_content {
+    background-color: var(--card-bg);                     
+    border: 2px solid rgba(139, 92, 246, 0.15);          
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(139, 92, 246, 0.08);     
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 250px;                                    
+}
+
+/* Card message (title/content) */
+.card_message {
+    font-size: 1rem;
+    color: var(--primary); /* same as "Like" button */
+    
+}
+
+
+/* Buttons container (Like, Delete, Total Likes) */
+.card_actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.85rem;
+}
+
+/* Heart button */
+.like {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Delete button */
+.delete_card {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: #ef4444;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Total Likes label */
+.total_likes {
+    color: var(--text-muted);
+}
